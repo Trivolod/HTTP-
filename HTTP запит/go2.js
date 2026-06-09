@@ -57,10 +57,10 @@ function parseTcpStringAsHttpRequest(string) {
   }
 
   return {
-    method: "...", 
-    uri : "...", 
-    headers:  "...", 
-    body :"...", 
+    method: method, 
+    uri: uri,
+    headers:  headers, 
+    body: body, 
   };
 }
 
